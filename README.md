@@ -1,5 +1,5 @@
 Hey, I'm Artem 👋  
-a **Senior Data Scientist (NLP) at Ozon Tech**.
+a **Senior Data Scientist** at Ozon Tech.
 
 - ⚙️ Building AI agents and RAG systems
 - 🧠 Fine-tuning, quantizing, and serving open-source models
